@@ -1,0 +1,56 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "uk-stove-sizing"
+version = "1.0.0"
+description = "Zero-dependency UK wood-burning stove kW heat-loss sizing, installation cost bands, Approved Document J clearance checks, and caller-rate wood-vs-gas/electric running-cost calculator."
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.9"
+authors = [
+  {name = "LogBurnerCost (Known by One, LLC)", email = "contact@logburnercost.co.uk"}
+]
+keywords = [
+  "uk",
+  "log-burner",
+  "wood-stove",
+  "heat-loss",
+  "kw-calculator",
+  "building-regulations",
+  "approved-document-j",
+  "running-cost",
+  "heating"
+]
+classifiers = [
+  "Development Status :: 5 - Production/Stable",
+  "Intended Audience :: Developers",
+  "Intended Audience :: End Users/Desktop",
+  "License :: OSI Approved :: MIT License",
+  "Operating System :: OS Independent",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.9",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Topic :: Scientific/Engineering",
+  "Topic :: Utilities"
+]
+
+[project.urls]
+Homepage = "https://logburnercost.co.uk/"
+Documentation = "https://logburnercost.co.uk/what-size-log-burner-do-i-need"
+"Install Cost Guide" = "https://logburnercost.co.uk/cost"
+"Part J Reference" = "https://logburnercost.co.uk/installers/building-regulations-part-j"
+"Running Cost Guide" = "https://logburnercost.co.uk/log-burner-running-cost"
+
+[project.scripts]
+uk-stove-sizing = "uk_stove_sizing.cli:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
